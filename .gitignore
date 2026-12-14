@@ -1,0 +1,25 @@
+# Arquivos compilados Java
+*.class
+
+# Logs
+*.log
+
+# Pastas de compilação
+target/
+build/
+out/
+
+# IDEs
+.idea/
+*.iml
+
+# Arquivos temporários do Windows
+Thumbs.db
+Desktop.ini
+
+# Arquivos com informações sensíveis
+.env
+.env.*
+
+# Configurações privadas do NetBeans
+nbproject/private/

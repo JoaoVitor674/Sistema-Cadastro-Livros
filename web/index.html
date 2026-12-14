@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <title>Sistema Livraria</title>
+        <link rel="stylesheet" href="Estilos/Style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <div class="geral">
+            <header class="Titulo">
+                <h1>Livraria</h1>
+            </header>
+            <div class="formu">
+                <button onclick="window.location.href='cadastrar.jsp'" class="cor space">
+                        Cadastrar
+                </button>
+                <form action="CadastroServlet" method="POST" accept-charset="UTF-8" style="display: inline;">
+                    <button type="submit" name="op" value="ListarTodosLivroAction" class="cor">
+                        Listar Todos
+                    </button>
+                    <button type="submit" name="op" value="ListarISBNLivroAction" class="cor">
+                        Listar por ISBN
+                    </button>
+                    <div class="space">
+                        <label>ISBN:</label>
+                        <input type="text" name="txtisbn">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </body>
+</html>

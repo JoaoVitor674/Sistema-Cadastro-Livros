@@ -1,0 +1,69 @@
+body{
+    text-align: center;
+    background-color: #E7E8EA;
+    font-family: britannic;
+}
+
+.cor{
+    background-color: #E1FD0A;
+    border-radius: 2px;
+    border: black solid 1px;
+    padding: 8px;
+    font-weight: bold;
+    text-align: center;
+    color: black;
+    font-size: 12px;
+}
+
+.formu{
+    width: 308px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.Titulo{
+    width: 250px;
+    height: 100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    background-color: #000080;
+    border-radius: 2px;
+    border: black solid 1px;
+    justify-content: center;
+    color: lightblue;
+    text-shadow:
+        -2px -2px 0 black,
+         2px -2px 0 black,
+        -2px  2px 0 black,
+         2px  2px 0 black;
+}
+
+.space{
+    margin-top: 10px;
+}
+
+.geral{
+    background-color: white;
+    width: 350px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 2px;
+    border: black solid 1px;
+}
+
+.divlistas{
+    background-color: white;
+    width: 1220px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 2px;
+    border: black solid 1px;
+}
+
+th, td{
+    border-radius: 1px;
+    padding: 9px;
+    border: 1.5px solid black;
+    align-items: center;
+}
